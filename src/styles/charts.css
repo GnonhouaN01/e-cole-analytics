@@ -1,0 +1,45 @@
+/* Animation d'entrée pour les barres et segments */
+.chart-element {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.chart-element:hover {
+  filter: brightness(90%);
+  transform: scale(1.02);
+}
+
+/* Style des axes D3 pour correspondre au design épuré */
+.domain {
+  display: none; /* Supprime la ligne de l'axe */
+}
+
+.tick line {
+  stroke: #f1f5f9; /* Lignes de grille très légères */
+}
+
+.tick text {
+  font-size: 11px;
+  fill: #94a3b8;
+  font-weight: 500;
+}
+
+/* Style spécifique pour la ligne de référence 95% */
+.reference-line {
+  stroke: #94a3b8;
+  stroke-dasharray: 4;
+  stroke-width: 1px;
+}
+
+/* Tooltip flottant (optionnel) */
+.d3-tooltip {
+  position: absolute;
+  background: rgba(30, 41, 59, 0.9);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  pointer-events: none;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  z-index: 50;
+}
