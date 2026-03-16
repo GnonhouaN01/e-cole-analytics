@@ -24,5 +24,5 @@ Une interface de gestion scolaire moderne offrant une visualisation claire et in
 
 1. **Cloner le projet**
    ```bash
-   git clone https://github.com/votre-utilisateur/e-cole-analytics.git
+   git clone https://github.com/GnonhouaN01/e-cole-analytics.git
    cd e-cole-analytics
